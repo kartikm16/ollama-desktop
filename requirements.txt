@@ -1,0 +1,10 @@
+pydantic>=2.0
+PyYAML>=6.0
+ollama>=0.3.0
+openai>=1.0.0
+playwright>=1.45
+pypdf>=4.0.0
+Pillow>=10.0.0
+pytesseract>=0.3.10
+pyperclip>=1.8.2
+pytest>=8.0

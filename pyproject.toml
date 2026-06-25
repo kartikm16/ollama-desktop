@@ -1,0 +1,19 @@
+[project]
+name = "ollama-desktop-agent"
+version = "0.1.0"
+description = "Local-first extensible autonomous agent framework."
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+ollama = ["ollama>=0.3.0"]
+openai = ["openai>=1.0.0"]
+browser = ["playwright>=1.45"]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

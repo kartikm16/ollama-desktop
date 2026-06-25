@@ -1,0 +1,16 @@
+model:
+  provider: ollama
+  model: qwen3
+  temperature: 0.2
+workspace: .
+memory_path: .agent_memory.json
+max_iterations: 20
+stream: true
+tool_policy:
+  default_permission: autonomous
+  require_confirmation:
+    - filesystem_delete
+    - shell_execute
+  disabled_tools: []
+  shell_timeout_seconds: 30
+  python_timeout_seconds: 30
